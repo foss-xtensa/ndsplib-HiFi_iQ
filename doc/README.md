@@ -18,7 +18,7 @@
     Ex: setenv XTENSA_CORE hifiiq_ao_so7_BM
 
 ## Compiling the Source Code: 
-  * Navigate to the testdriver directory:   …/NDSP_REL_V0_9_0/build/project/xtclang/testdriver
+  * Navigate to the testdriver directory:   …/NDSP_REL_V1_0_0/build/project/xtclang/testdriver
   * **CLEAN:**  make clean -j   
   * **BUILD:**  make all -j 
                 make all -j MEM_MODEL=X    //Where X = 1 or 2 
@@ -26,7 +26,7 @@
 
 
 ## Running the executable: 
-  ### Navigate to the bin directory: …/NDSP_REL_V0_9_0/build/bin
+  ### Navigate to the bin directory: …/NDSP_REL_V1_0_0/build/bin
   ### Performance tests:
   * xt-run testdriver-hifiiq_ao_so7_BM__rj6__mm2_release_clang-Xtensa-release -mips -sanity         
   * xt-run testdriver-hifiiq_ao_so7_BM__rj6__mm2_release_clang-Xtensa-release -mips -brief 
